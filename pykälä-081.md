@@ -1,0 +1,5 @@
+## 81 § · Valtion verot ja maksut
+
+Valtion verosta säädetään lailla, joka sisältää säännökset verovelvollisuuden ja veron suuruuden perusteista sekä verovelvollisen oikeusturvasta.
+
+Valtion viranomaisten virkatoimien, palvelujen ja muun toiminnan maksullisuuden sekä maksujen suuruuden yleisistä perusteista säädetään lailla.
