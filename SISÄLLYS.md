@@ -146,3 +146,4 @@
 - [13 luku · Loppusäännökset](muut/13-luku.md)
 - [130 § · Voimaantulo](pykälä-130.md)
 - [131 § · Kumottavat perustuslait](pykälä-131.md)
+- [Tämä laki tulee voimaan 1 päivänä kesäkuuta 2007.](muut/voimaantulo-596-2007.md)
