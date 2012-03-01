@@ -58,7 +58,7 @@
 - [50 § · Eduskunnan toiminnan julkisuus](pykälä-050.md)
 - [51 § · Eduskuntatyössä käytettävät kielet](pykälä-051.md)
 - [52 § · Eduskunnan työjärjestys sekä ohje- ja johtosäännöt](pykälä-052.md)
-- [53 § · Kansanäänestyksen järjestäminen](pykälä-053.md)
+- [53 § · Kansanäänestys ja kansalaisaloite (4.11.2011/1112)](pykälä-053.md)
 - [5 luku · Tasavallan presidentti ja valtioneuvosto](muut/5-luku.md)
 - [54 § · Tasavallan presidentin valinta](pykälä-054.md)
 - [55 § · Presidentin toimikausi](pykälä-055.md)
@@ -148,3 +148,4 @@
 - [131 § · Kumottavat perustuslait](pykälä-131.md)
 - [Tämä laki tulee voimaan 1 päivänä kesäkuuta 2007.](muut/voimaantulo-596-2007.md)
 - [Tämä laki tulee voimaan 1 päivänä lokakuuta 2007.](muut/voimaantulo-802-2007.md)
+- [Tämä laki tulee voimaan 1 päivänä maaliskuuta 2012.](muut/voimaantulo-1112-2011.md)

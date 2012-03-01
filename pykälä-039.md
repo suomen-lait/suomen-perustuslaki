@@ -1,6 +1,6 @@
 ## 39 § · Asian vireilletulo eduskunnassa
 
-Asia tulee eduskunnassa vireille hallituksen esityksellä tai kansanedustajan aloitteella taikka muulla tässä perustuslaissa tai eduskunnan työjärjestyksessä säädetyllä tavalla.
+Asia tulee eduskunnassa vireille valtioneuvoston antamalla hallituksen esityksellä tai kansanedustajan aloitteella taikka muulla tässä perustuslaissa tai eduskunnan työjärjestyksessä säädetyllä tavalla.
 
 Kansanedustajalla on oikeus tehdä:
 
