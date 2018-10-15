@@ -149,3 +149,4 @@
 - [Tämä laki tulee voimaan 1 päivänä kesäkuuta 2007.](muut/voimaantulo-596-2007.md)
 - [Tämä laki tulee voimaan 1 päivänä lokakuuta 2007.](muut/voimaantulo-802-2007.md)
 - [Tämä laki tulee voimaan 1 päivänä maaliskuuta 2012.](muut/voimaantulo-1112-2011.md)
+- [Tämä laki tulee voimaan 15 päivänä lokakuuta 2018.](muut/voimaantulo-817-2018.md)

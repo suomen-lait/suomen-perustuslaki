@@ -8,4 +8,4 @@ Tällä perustuslailla kumotaan niihin myöhemmin tehtyine muutoksineen:
 
 3) valtakunnanoikeudesta 25 päivänä marraskuuta 1922 annettu laki (273/1922); sekä
 
-4) eduskunnan oikeudesta tarkastaa valtio-neuvoston jäsenten ja oikeuskanslerin sekä eduskunnan oikeusasiamiehen virkatointen lainmukaisuutta 25 päivänä marraskuuta 1922 annettu laki (274/1922).
+4) eduskunnan oikeudesta tarkastaa valtioneuvoston jäsenten ja oikeuskanslerin sekä eduskunnan oikeusasiamiehen virkatointen lainmukaisuutta 25 päivänä marraskuuta 1922 annettu laki (274/1922).
